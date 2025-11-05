@@ -1,3 +1,8 @@
+# User-specific directories
+knowledge-base/
+.windsurf/
+.cursor/
+
 # History files
 .Rhistory
 .Rapp.history
